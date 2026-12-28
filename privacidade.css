@@ -1,0 +1,11 @@
+:root{color-scheme:dark}
+body{margin:0;background:#0a0e16;color:#e8ebf1;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:660px;margin:0 auto;padding:48px 22px 72px}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}
+h2{font-size:20px;margin:36px 0 8px}
+p,li{margin:0 0 12px}ul{padding-left:20px}
+a{color:#7fb6ff}
+.data{color:#a9b2c1;font-size:15px}
+.escolha{margin-top:12px;padding:18px 20px;border:1px solid #364154;border-radius:14px;background:#141b27}
+.escolha button{min-height:44px;padding:0 20px;border:0;border-radius:10px;background:#f2f4f8;color:#0a0e16;font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer}
+:focus-visible{outline:3px solid #1f87ff;outline-offset:2px}

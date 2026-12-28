@@ -1,0 +1,12 @@
+.med{position:fixed;left:16px;bottom:16px;z-index:1000;box-sizing:border-box;width:min(380px,calc(100vw - 32px));padding:16px 18px;border-radius:14px;background:var(--mf);color:var(--mt);border:1px solid var(--ml);box-shadow:0 12px 32px rgba(0,0,0,.28);text-align:left;font-size:14px;line-height:1.5}
+.med-escuro{--mf:#141b27;--mt:#f2f4f8;--ml:#364154;--mb:#f2f4f8;--mbt:#0a0e16}
+.med-claro{--mf:#fff;--mt:#0a1220;--ml:#cfd7e3;--mb:#0a1220;--mbt:#fff}
+.med p{margin:0 0 12px;font-size:14px;line-height:1.5;color:var(--mt);max-width:none}
+.med a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.med div{display:flex;gap:10px}
+.med button{flex:1;min-height:44px;margin:0;padding:0 14px;border-radius:10px;border:1px solid var(--mb);background:transparent;color:var(--mt);font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer}
+.med button:hover{background:var(--mb);color:var(--mbt)}
+.med :focus-visible{outline:3px solid #1f87ff;outline-offset:2px}
+@media(max-width:480px){.med{left:12px;bottom:12px;width:calc(100vw - 24px)}}
+.med-link{display:block;margin:0;padding:14px;text-align:center;font-size:13px}
+.med-link a{color:inherit;text-decoration:underline;text-underline-offset:3px}
